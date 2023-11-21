@@ -1,3 +1,5 @@
+`data` is the one argument given to each event. It is a python dictionary describing the state of the player and of the game world.
+
 ### x
 This is the player's x coordinate as a float.
 
